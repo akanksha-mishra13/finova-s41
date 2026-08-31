@@ -874,7 +874,7 @@ Team Members:
 
 5.SHREYANSH SHASHANK
 
-6.SWASTIK KUMAR
+6.Srustidas Mohapatra
 
 ## 🇮🇳 Smart India Hackathon
 
