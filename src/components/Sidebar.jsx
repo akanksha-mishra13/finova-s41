@@ -60,9 +60,9 @@ const mainNavigation = [
     path: "/ai",
   },
   {
-  name: "Financial Assistant",
+  name: "Benefit Navigator",
   icon: Sparkles,
-  path: "/financial-assistant",
+  path: "/benefits",
 }
 ];
 

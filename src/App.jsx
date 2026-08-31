@@ -15,7 +15,7 @@ import Landing from "./pages/Landing";
 import Login from "./pages/Login";
 
 import Signup from "./pages/Signup";
-import FinancialAssistant from "./pages/FinancialAssistant";
+import GovernmentBenefitNavigator from "./pages/GovernmentBenefitNavigator";
 import Dashboard from "./pages/Dashboard";
 import Money from "./pages/Money";
 import Transactions from "./pages/Transactions";
@@ -157,11 +157,11 @@ function DashboardLayout() {
             path="/ai"
             element={<AICopilot />}
           />
-
           <Route
-            path="/financial-assistant"
-            element={<FinancialAssistant />}
+            path="/benefits"
+            element={<GovernmentBenefitNavigator />}
           />
+
 
           <Route
             path="/consent"
