@@ -12,6 +12,7 @@ import {
   ChevronLeft,
   X,
   LogOut,
+  Sparkles,
 } from "lucide-react";
 
 import { NavLink } from "react-router-dom";
@@ -58,6 +59,11 @@ const mainNavigation = [
     icon: Bot,
     path: "/ai",
   },
+  {
+  name: "Financial Assistant",
+  icon: Sparkles,
+  path: "/financial-assistant",
+}
 ];
 
 const bottomNavigation = [
