@@ -13,7 +13,7 @@ import MiniAIAssistant from "./components/MiniAIAssistant";
 import Landing from "./pages/Landing";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
-
+import PrivacyVault from "./pages/PrivacyVault";
 import Dashboard from "./pages/Dashboard";
 import Money from "./pages/Money";
 import Transactions from "./pages/Transactions";
@@ -150,6 +150,10 @@ function DashboardLayout() {
           <Route
             path="/settings"
             element={<Settings />}
+          />
+          <Route
+            path="/privacy"
+            element={<PrivacyVault />}
           />
 
           <Route

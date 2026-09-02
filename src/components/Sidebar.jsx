@@ -77,6 +77,11 @@ const bottomNavigation = [
     icon: Settings,
     path: "/settings",
   },
+  {
+  name: "Privacy Vault",
+  icon: ShieldCheck,
+  path: "/privacy",
+  },
 ];
 
 function Sidebar({
