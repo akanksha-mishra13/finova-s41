@@ -13,7 +13,7 @@
 
 ---
 
-##  What is Finova
+##  What is Finova?
 **Finova** is an AI-powered financial health and decision-support platform built for **Smart India Hackathon Problem Statement 41**.
 
 Most financial applications tell users **what happened to their money**.
